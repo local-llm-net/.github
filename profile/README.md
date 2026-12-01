@@ -1,12 +1,3 @@
-## Hi there 👋
+## Private AI that fits your workload, not just your hardware.
 
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+We help teams evaluate, deploy and operate AI on their own devices or infrastructure, with measured quality, performance and cost. Sometimes the right answer is to stay hosted; we'll tell you.

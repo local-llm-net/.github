@@ -1,6 +1,7 @@
 <p align="center">
   <picture>
-    <img src="https://raw.githubusercontent.com/local-llm-net/.github/main/profile/assets/logo.png" alt="local-llm.net" width="220">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/local-llm-net/.github/main/profile/assets/wordmark-dark.png">
+    <img src="https://raw.githubusercontent.com/local-llm-net/.github/main/profile/assets/wordmark-light.png" alt="local-llm.net" width="640">
   </picture>
 </p>
 

@@ -27,6 +27,8 @@ Every project here runs inference in-process, on your own hardware: no cloud cal
 | **[llamafu](https://github.com/local-llm-net/llamafu)** | Mobile inference (Flutter). LLMs **directly on iOS and Android** via FFI: vision, tool calling, streaming, LoRA hot-swapping. Works offline. | [llamafu](https://llamafu.local-llm.net) |
 | **[cllm](https://github.com/local-llm-net/cllm)** | Bare-metal unikernel (C). **No operating system.** Boots on x86 hardware and serves inference over HTTP. The kernel *is* the application. | [cllm](https://cllm.local-llm.net) |
 | **[clowd](https://github.com/local-llm-net/clowd)** | Desktop assistant (Tauri + Rust). CPU-first **local AI assistant for laptops** — streaming chat, document RAG, built-in OpenAI-compatible API server for editors, MCP tool calling, Whisper voice input. No accounts, no cloud, no telemetry. | [clowd](https://clowd.local-llm.net) |
+| **[rullur](https://github.com/local-llm-net/rullur)** | Inference engine (Rust). Transparent internals — every step is an inspectable micro-op across **32 architectures and 5 backends** (CPU, CUDA, ROCm, Metal, Vulkan). Extend in hours. | [rullur](https://rullur.local-llm.net) |
+| **[smid](https://github.com/local-llm-net/smid)** | Research libraries (Rust). Compiles a *known* LLM deployment into an immutable **.smid bundle** under an exact-quality contract — and publishes the measurement discipline, including negative results. | [smid](https://smid.local-llm.net) |
 | **[zigllm](https://github.com/local-llm-net/zigllm)** | Educational LLM (Zig). **Learn by building.** 18 model families, 285+ tests, 6 progressive layers from raw tensors to text generation. | [zigllm](https://zigllm.local-llm.net) |
 
 ### What sets the stack apart

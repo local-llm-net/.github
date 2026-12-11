@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/local-llm-net/.github/main/profile/assets/wordmark-dark.png">
-    <img src="https://raw.githubusercontent.com/local-llm-net/.github/main/profile/assets/wordmark-light.png" alt="local-llm.net" width="640">
+    <img src="https://raw.githubusercontent.com/local-llm-net/.github/main/profile/assets/wordmark-light.png" alt="local-llm.net" width="480">
   </picture>
 </p>
 
@@ -34,11 +34,11 @@ Every project here runs inference in-process, on your own hardware: no cloud cal
 
 ### What sets the stack apart
 
-- **47 architectures** — LLaMA, Qwen, Gemma, Phi, DeepSeek, Mistral, GPT-2, Whisper, BERT, Mamba and more, sharing one unified interface.
-- **6 native bindings** — Python, Node.js, Go, PHP, Rust, C/C++. Call `model.generate()` directly: no HTTP serialization, no connection pooling, no JSON parsing.
-- **7 GPU backends** — CUDA, Metal, ROCm, OpenCL, Vulkan, SYCL, RPC. Run on whatever hardware you have.
-- **18+ quantization formats** — K-quant, IQ-quant, up to 95% memory reduction. Run 7B models on a phone.
-- **Full Ollama compatibility** — same CLI commands, same Modelfile format, same model registry. Migrate in minutes.
+- **Every layer, one family** — a server, Rust runtimes, a .NET library, a Flutter plugin, a desktop app, a unikernel and a teaching codebase, all built around local inference.
+- **In-process by default** — call the model directly from Python, Node.js, Go, PHP, Rust, C#, Dart or C: no daemon, no HTTP round-trip, no JSON parsing.
+- **OpenAI- and Anthropic-compatible APIs** — when you do want a server, mullama speaks both, and imports Ollama Modelfiles.
+- **GGUF everywhere** — the same quantized model files work across the stack, from a laptop CPU to a GPU box to a phone.
+- **Honest status** — each README says what is verified, what is experimental, and what is still on the roadmap.
 
 ### Independent guidance
 
@@ -47,23 +47,24 @@ Every project here runs inference in-process, on your own hardware: no cloud cal
 ### Get started
 
 ```bash
-# Local LLM server + library
-pip install mullama && mullama run llama3.2:1b "Explain gravity"
+# Local LLM server + library (Linux / macOS)
+curl -fsSL https://raw.githubusercontent.com/local-llm-net/mullama/main/scripts/install.sh | sh
+mullama run llama3.2:1b "Explain gravity"
 
 # Mobile (Flutter)
 flutter pub add llamafu
 
-# .NET (NuGet)
-dotnet add package Llmdot.Core
+# .NET command-line tool
+dotnet tool install -g Llmdot.Cli
 
 # Rust runtime
-cargo add mullama
+cargo add unillm-runtime
 
-# Build an LLM from scratch
-git clone https://github.com/local-llm-net/zigllm && cd zigllm && zig build test
+# Learn how an LLM works, layer by layer
+git clone https://github.com/local-llm-net/zigllm && cd zigllm && zig build test-foundation
 
-# Boot a unikernel
-git clone https://github.com/local-llm-net/cllm && cd cllm && make run
+# Boot a unikernel in QEMU
+git clone --recursive https://github.com/local-llm-net/cllm && cd cllm && make run
 ```
 
 <sub>local-llm.net is operated by Neul Labs Limited. Tool pages on the site disclose anything we build ourselves — see the [editorial policy](https://www.local-llm.net/editorial-policy/).</sub>

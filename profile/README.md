@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/local-llm-net/.github/main/profile/assets/wordmark-dark.png">
-    <img src="https://raw.githubusercontent.com/local-llm-net/.github/main/profile/assets/wordmark-light.png" alt="local-llm.net" width="480">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/local-llm-net/.github/main/profile/assets/wordmark-dark.png?v=2">
+    <img src="https://raw.githubusercontent.com/local-llm-net/.github/main/profile/assets/wordmark-light.png?v=2" alt="local-llm.net" width="480">
   </picture>
 </p>
 
@@ -22,15 +22,15 @@ Every project here runs inference in-process, on your own hardware: no cloud cal
 
 | tool | what it does | site & docs |
 |---|---|---|
-| **[mullama](https://github.com/local-llm-net/mullama)** | Local LLM server + library. Drop-in Ollama replacement with **6 native bindings** (Python, Node.js, Go, PHP, Rust, C/C++). Embed in-process or serve OpenAI-compatible APIs. | [mullama](https://mullama.local-llm.net) |
-| **[unillm](https://github.com/local-llm-net/unillm)** | Inference runtime (Rust). **47 model architectures** behind one `Model` trait. Hybrid KV cache (RadixAttention + PagedAttention), continuous batching, SafeTensors + GGUF + PyTorch weights. | [unillm](https://unillm.local-llm.net) |
-| **[llmdot](https://github.com/local-llm-net/llmdot)** | .NET inference (C#). Run local GGUF models from .NET — one NuGet package, in-process, plugs into `Microsoft.Extensions.AI`. | [llmdot](https://llmdot.local-llm.net) |
+| **[mullama](https://github.com/local-llm-net/mullama)** | Local LLM server + library with **native bindings** for Python, Node.js, Go, PHP, Rust and C/C++. Ollama-style CLI and Modelfiles; embed in-process or serve OpenAI- and Anthropic-compatible APIs with a built-in web UI. | [mullama](https://mullama.local-llm.net) |
+| **[unillm](https://github.com/local-llm-net/unillm)** | Inference runtime (Rust). **Modular by design**: many architectures behind one `Model` trait (LLaMA validated end to end), hybrid KV cache, continuous batching, GGUF + SafeTensors weights, CLI and HTTP server. | [unillm](https://unillm.local-llm.net) |
+| **[llmdot](https://github.com/local-llm-net/llmdot)** | .NET inference (C#). Run local GGUF models from .NET in-process, with a CLI and `Microsoft.Extensions.AI` integration. Pre-alpha. | [llmdot](https://llmdot.local-llm.net) |
 | **[llamafu](https://github.com/local-llm-net/llamafu)** | Mobile inference (Flutter). LLMs **directly on iOS and Android** via FFI: vision, tool calling, streaming, LoRA hot-swapping. Works offline. | [llamafu](https://llamafu.local-llm.net) |
 | **[cllm](https://github.com/local-llm-net/cllm)** | Bare-metal unikernel (C). **No operating system.** Boots on x86 hardware and serves inference over HTTP. The kernel *is* the application. | [cllm](https://cllm.local-llm.net) |
 | **[clowd](https://github.com/local-llm-net/clowd)** | Desktop assistant (Tauri + Rust). CPU-first **local AI assistant for laptops** — streaming chat, document RAG, built-in OpenAI-compatible API server for editors, MCP tool calling, Whisper voice input. No accounts, no cloud, no telemetry. | [clowd](https://clowd.local-llm.net) |
-| **[rullur](https://github.com/local-llm-net/rullur)** | Inference engine (Rust). Transparent internals — every step is an inspectable micro-op across **32 architectures and 5 backends** (CPU, CUDA, ROCm, Metal, Vulkan). Extend in hours. | [rullur](https://rullur.local-llm.net) |
+| **[rullur](https://github.com/local-llm-net/rullur)** | Inference engine (Rust). **Transparent internals**: every step is an inspectable micro-op in a computation graph. Verified on CUDA for LLaMA, Phi-3 and Qwen2.5; more architectures and backends in progress. | [rullur](https://rullur.local-llm.net) |
 | **[smid](https://github.com/local-llm-net/smid)** | Research libraries (Rust). Compiles a *known* LLM deployment into an immutable **.smid bundle** under an exact-quality contract — and publishes the measurement discipline, including negative results. | [smid](https://smid.local-llm.net) |
-| **[zigllm](https://github.com/local-llm-net/zigllm)** | Educational LLM (Zig). **Learn by building.** 18 model families, 285+ tests, 6 progressive layers from raw tensors to text generation. | [zigllm](https://zigllm.local-llm.net) |
+| **[zigllm](https://github.com/local-llm-net/zigllm)** | Educational LLM (Zig). **Learn by building.** 15 architectures, 340+ tests, 6 progressive layers from raw tensors to text generation. | [zigllm](https://zigllm.local-llm.net) |
 
 ### What sets the stack apart
 

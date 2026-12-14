@@ -67,4 +67,9 @@ git clone https://github.com/local-llm-net/zigllm && cd zigllm && zig build test
 git clone --recursive https://github.com/local-llm-net/cllm && cd cllm && make run
 ```
 
+## Contributors
+
+<!-- contributors:start -->
+<!-- contributors:end -->
+
 <sub>local-llm.net is operated by Neul Labs Limited. Tool pages on the site disclose anything we build ourselves — see the [editorial policy](https://www.local-llm.net/editorial-policy/).</sub>

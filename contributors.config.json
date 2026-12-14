@@ -1,0 +1,10 @@
+{
+  "org": "local-llm-net",
+  "owners": ["dipankar"],
+  "exclude": ["claude"],
+  "exclude_repos": [],
+  "since": {},
+  "board_url": "https://github.com/orgs/local-llm-net/projects/1",
+  "discussions_url": "https://github.com/orgs/local-llm-net/discussions",
+  "max": 100
+}

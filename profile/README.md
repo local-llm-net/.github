@@ -70,6 +70,16 @@ git clone --recursive https://github.com/local-llm-net/cllm && cd cllm && make r
 ## Contributors
 
 <!-- contributors:start -->
+
+<p align="left">
+<a href="https://github.com/acarioni"><img src="https://github.com/acarioni.png?size=96" width="48" height="48" alt="acarioni" title="acarioni"></a>
+<a href="https://github.com/theofficejackpot"><img src="https://github.com/theofficejackpot.png?size=96" width="48" height="48" alt="theofficejackpot" title="theofficejackpot"></a>
+<a href="https://github.com/l1ahim"><img src="https://github.com/l1ahim.png?size=96" width="48" height="48" alt="l1ahim" title="l1ahim"></a>
+<a href="https://github.com/yzc3582"><img src="https://github.com/yzc3582.png?size=96" width="48" height="48" alt="yzc3582" title="yzc3582"></a>
+</p>
+
+Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/local-llm-net/projects/1) or say hello in [Discussions](https://github.com/orgs/local-llm-net/discussions).
+
 <!-- contributors:end -->
 
 <sub>local-llm.net is operated by Neul Labs Limited. Tool pages on the site disclose anything we build ourselves — see the [editorial policy](https://www.local-llm.net/editorial-policy/).</sub>

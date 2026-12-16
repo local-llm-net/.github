@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and help
+    url: https://github.com/orgs/local-llm-net/discussions
+    about: Ask in Discussions (Q&A). There are no silly questions.
+  - name: Find something to work on
+    url: https://github.com/orgs/local-llm-net/discussions/9
+    about: The vision, the projects, and tickets you can take on today.
+  - name: Report a security problem
+    url: https://github.com/local-llm-net/.github/blob/main/CONTRIBUTING.md#security
+    about: Never in a public issue. Use the repository's Security tab → Report a vulnerability.

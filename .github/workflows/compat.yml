@@ -1,0 +1,71 @@
+name: Compatibility matrix
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "compat/**"
+      - "scripts/render_compat.py"
+  pull_request:
+    paths:
+      - "compat/**"
+      - "scripts/render_compat.py"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: compat-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  # Pull requests (including from forks): validate matrix.json only.
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Validate and render
+        run: python3 scripts/render_compat.py
+
+  # main and manual runs: re-render and commit compat/README.md if it changed.
+  render:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Render the matrix
+        run: python3 scripts/render_compat.py
+
+      # Committing through the contents API makes github-actions[bot] the
+      # author of a signed commit, with no git identity to configure. Commits
+      # made with GITHUB_TOKEN don't trigger workflows, so this can't loop.
+      - name: Commit if the README changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          if git diff --quiet -- compat/README.md && git ls-files --error-unmatch compat/README.md >/dev/null 2>&1; then
+            echo "No change."
+            exit 0
+          fi
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/contents/compat/README.md?ref=$BRANCH" --jq .sha 2>/dev/null || true)
+          base64 -w0 compat/README.md > "$RUNNER_TEMP/compat.b64"
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/compat/README.md" \
+            -f message="Update compatibility matrix" \
+            -f branch="$BRANCH" \
+            ${sha:+-f sha="$sha"} \
+            -F content=@"$RUNNER_TEMP/compat.b64" \
+            --jq '"Committed " + .commit.sha'

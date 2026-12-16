@@ -5,7 +5,11 @@ body:
   - type: markdown
     attributes:
       value: |
-        Ran the project on your hardware or with a particular model? Report it here, **even if everything worked**. These reports build our compatibility matrix and count as a contribution.
+        Ran the project on your hardware or with a particular model? Report it here, **even if everything worked**. These reports count as a contribution.
+
+        Each report becomes a row in the org-wide [model compatibility matrix](https://github.com/local-llm-net/.github/blob/main/compat/README.md), with this issue linked as the source. Prefer to add the row yourself? See [how to add a result](https://github.com/local-llm-net/.github/blob/main/compat/CONTRIBUTING.md); it makes a good first pull request.
+
+        The matrix shows your platform, model and speed, so please give exact versions and leave out anything you don't want public.
   - type: input
     id: version
     attributes:

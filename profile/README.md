@@ -72,6 +72,8 @@ git clone --recursive https://github.com/local-llm-net/cllm && cd cllm && make r
 <!-- contributors:start -->
 
 <p align="left">
+<a href="https://github.com/iannini25"><img src="https://github.com/iannini25.png?size=96" width="48" height="48" alt="iannini25" title="iannini25"></a>
+<a href="https://github.com/Aadithya-kl"><img src="https://github.com/Aadithya-kl.png?size=96" width="48" height="48" alt="Aadithya-kl" title="Aadithya-kl"></a>
 <a href="https://github.com/acarioni"><img src="https://github.com/acarioni.png?size=96" width="48" height="48" alt="acarioni" title="acarioni"></a>
 <a href="https://github.com/theofficejackpot"><img src="https://github.com/theofficejackpot.png?size=96" width="48" height="48" alt="theofficejackpot" title="theofficejackpot"></a>
 <a href="https://github.com/l1ahim"><img src="https://github.com/l1ahim.png?size=96" width="48" height="48" alt="l1ahim" title="l1ahim"></a>

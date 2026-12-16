@@ -16,21 +16,33 @@ We build open-source runtimes for running LLMs locally — on servers, desktops,
 
 ---
 
-Every project here runs inference in-process, on your own hardware: no cloud calls, no per-token fees, no data leaving your boundary. Most projects solve one layer of the stack. We cover it end to end — from a unikernel that boots straight into inference, to a Flutter plugin that runs models in your pocket.
+Every project here runs inference in-process, on your own hardware: no cloud calls, no per-token fees, no data leaving your boundary. Most projects solve one layer of the stack. We cover it end to end — from a unikernel that boots straight into an HTTP server, to a Flutter plugin that runs models in your pocket.
 
 ### The stack
 
-| tool | what it does | site & docs |
+| tool | what it does | start contributing |
 |---|---|---|
-| **[mullama](https://github.com/local-llm-net/mullama)** | Local LLM server + library with **native bindings** for Python, Node.js, Go, PHP, Rust and C/C++. Ollama-style CLI and Modelfiles; embed in-process or serve OpenAI- and Anthropic-compatible APIs with a built-in web UI. | [mullama](https://mullama.local-llm.net) |
-| **[unillm](https://github.com/local-llm-net/unillm)** | Inference runtime (Rust). **Modular by design**: many architectures behind one `Model` trait (LLaMA validated end to end), hybrid KV cache, continuous batching, GGUF + SafeTensors weights, CLI and HTTP server. | [unillm](https://unillm.local-llm.net) |
-| **[llmdot](https://github.com/local-llm-net/llmdot)** | .NET inference (C#). Run local GGUF models from .NET in-process, with a CLI and `Microsoft.Extensions.AI` integration. Pre-alpha. | [llmdot](https://llmdot.local-llm.net) |
-| **[llamafu](https://github.com/local-llm-net/llamafu)** | Mobile inference (Flutter). LLMs **directly on iOS and Android** via FFI: vision, tool calling, streaming, LoRA hot-swapping. Works offline. | [llamafu](https://llamafu.local-llm.net) |
-| **[cllm](https://github.com/local-llm-net/cllm)** | Bare-metal unikernel (C). **No operating system.** Boots on x86 hardware and serves inference over HTTP. The kernel *is* the application. | [cllm](https://cllm.local-llm.net) |
-| **[clowd](https://github.com/local-llm-net/clowd)** | Desktop assistant (Tauri + Rust). CPU-first **local AI assistant for laptops** — streaming chat, document RAG, built-in OpenAI-compatible API server for editors, MCP tool calling, Whisper voice input. No accounts, no cloud, no telemetry. | [clowd](https://clowd.local-llm.net) |
-| **[rullur](https://github.com/local-llm-net/rullur)** | Inference engine (Rust). **Transparent internals**: every step is an inspectable micro-op in a computation graph. Verified on CUDA for LLaMA, Phi-3 and Qwen2.5; more architectures and backends in progress. | [rullur](https://rullur.local-llm.net) |
-| **[smid](https://github.com/local-llm-net/smid)** | Research libraries (Rust). Compiles a *known* LLM deployment into an immutable **.smid bundle** under an exact-quality contract — and publishes the measurement discipline, including negative results. | [smid](https://smid.local-llm.net) |
-| **[zigllm](https://github.com/local-llm-net/zigllm)** | Educational LLM (Zig). **Learn by building.** 15 architectures, 340+ tests, 6 progressive layers from raw tensors to text generation. | [zigllm](https://zigllm.local-llm.net) |
+| **[mullama](https://github.com/local-llm-net/mullama)** | Local LLM server + library with **native bindings** for Python, Node.js, Go, PHP, Rust and C/C++. Ollama-style CLI and Modelfiles; embed in-process or serve OpenAI- and Anthropic-compatible APIs with a built-in web UI. | [good first issues](https://github.com/local-llm-net/mullama/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+| **[unillm](https://github.com/local-llm-net/unillm)** | Inference runtime (Rust). **Modular by design**: many architectures behind one `Model` trait (LLaMA validated end to end), hybrid KV cache, continuous batching, GGUF + SafeTensors weights, CLI and HTTP server. | [good first issues](https://github.com/local-llm-net/unillm/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+| **[llmdot](https://github.com/local-llm-net/llmdot)** | .NET inference (C#). Run local GGUF models from .NET in-process, with a CLI and `Microsoft.Extensions.AI` integration. Pre-alpha. | [good first issues](https://github.com/local-llm-net/llmdot/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+| **[llamafu](https://github.com/local-llm-net/llamafu)** | Mobile inference (Flutter). LLMs **directly on iOS and Android** via FFI: vision, tool calling, streaming, LoRA hot-swapping. Works offline. | [good first issues](https://github.com/local-llm-net/llamafu/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+| **[cllm](https://github.com/local-llm-net/cllm)** | Bare-metal unikernel (C). **No operating system.** Boots on x86 and serves HTTP with no OS; linking LLM inference into the kernel is the open challenge. The kernel *is* the application. | [good first issues](https://github.com/local-llm-net/cllm/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+| **[clowd](https://github.com/local-llm-net/clowd)** | Desktop assistant (Tauri + Rust). CPU-first **local AI assistant for laptops** — streaming chat, document RAG, built-in OpenAI-compatible API server for editors, MCP tool calling, Whisper voice input. No accounts, no cloud, no telemetry. | [good first issues](https://github.com/local-llm-net/clowd/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+| **[rullur](https://github.com/local-llm-net/rullur)** | Inference engine (Rust). **Transparent internals**: every step is an inspectable micro-op in a computation graph. Verified on CUDA for LLaMA, Phi-3 and Qwen2.5; more architectures and backends in progress. | [good first issues](https://github.com/local-llm-net/rullur/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+| **[smid](https://github.com/local-llm-net/smid)** | Research libraries (Rust). Compiles a *known* LLM deployment into an immutable **.smid bundle** under an exact-quality contract — and publishes the measurement discipline, including negative results. | [good first issues](https://github.com/local-llm-net/smid/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+| **[zigllm](https://github.com/local-llm-net/zigllm)** | Educational LLM (Zig). **Learn by building.** 15 architectures, 340+ tests, 6 progressive layers from raw tensors to text generation. | [good first issues](https://github.com/local-llm-net/zigllm/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+
+### Which project should I use?
+
+- **Run a local model today, from your own code or as a server:** [mullama](https://github.com/local-llm-net/mullama) (llama.cpp-backed; Python, Node.js, Go, PHP, Rust, C).
+- **A desktop app for chat and your documents:** [clowd](https://github.com/local-llm-net/clowd).
+- **On a phone:** [llamafu](https://github.com/local-llm-net/llamafu) (Flutter). **From .NET:** [llmdot](https://github.com/local-llm-net/llmdot).
+- **Many model architectures in pure Rust:** [unillm](https://github.com/local-llm-net/unillm). **Understand GPU serving step by step:** [rullur](https://github.com/local-llm-net/rullur). **Measure deployments honestly:** [smid](https://github.com/local-llm-net/smid).
+- **Learn how an LLM works by building one:** [zigllm](https://github.com/local-llm-net/zigllm). **Run without an OS:** [cllm](https://github.com/local-llm-net/cllm).
+
+### Contribute
+
+Local AI is going mainstream, and these projects are early enough that one contributor can shape them. Read [the vision and tickets you can take on today](https://github.com/orgs/local-llm-net/discussions/9), browse the [roadmap board](https://github.com/orgs/local-llm-net/projects/1), or say hello in [Discussions](https://github.com/orgs/local-llm-net/discussions). Ran a project on your own hardware? A test report counts as a contribution. Mentorship is available through the [Open Source Mentorship Programme](https://github.com/orgs/local-llm-net/discussions/2).
 
 ### What sets the stack apart
 

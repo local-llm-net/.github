@@ -90,6 +90,7 @@ git clone --recursive https://github.com/local-llm-net/cllm && cd cllm && make r
 <a href="https://github.com/Boulea7"><img src="https://github.com/Boulea7.png?size=96" width="48" height="48" alt="Boulea7" title="Boulea7"></a>
 <a href="https://github.com/suirindo"><img src="https://github.com/suirindo.png?size=96" width="48" height="48" alt="suirindo" title="suirindo"></a>
 <a href="https://github.com/HendricSimarmata"><img src="https://github.com/HendricSimarmata.png?size=96" width="48" height="48" alt="HendricSimarmata" title="HendricSimarmata"></a>
+<a href="https://github.com/vidde7"><img src="https://github.com/vidde7.png?size=96" width="48" height="48" alt="vidde7" title="vidde7"></a>
 <a href="https://github.com/acarioni"><img src="https://github.com/acarioni.png?size=96" width="48" height="48" alt="acarioni" title="acarioni"></a>
 <a href="https://github.com/theofficejackpot"><img src="https://github.com/theofficejackpot.png?size=96" width="48" height="48" alt="theofficejackpot" title="theofficejackpot"></a>
 <a href="https://github.com/l1ahim"><img src="https://github.com/l1ahim.png?size=96" width="48" height="48" alt="l1ahim" title="l1ahim"></a>

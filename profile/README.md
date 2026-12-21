@@ -81,6 +81,8 @@ git clone --recursive https://github.com/local-llm-net/cllm && cd cllm && make r
 
 ## Contributors
 
+Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/local-llm-net/talent) so clients and employers can find your work.
+
 <!-- contributors:start -->
 
 <p align="left">

@@ -86,6 +86,7 @@ git clone --recursive https://github.com/local-llm-net/cllm && cd cllm && make r
 <p align="left">
 <a href="https://github.com/iannini25"><img src="https://github.com/iannini25.png?size=96" width="48" height="48" alt="iannini25" title="iannini25"></a>
 <a href="https://github.com/suirindo"><img src="https://github.com/suirindo.png?size=96" width="48" height="48" alt="suirindo" title="suirindo"></a>
+<a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
 <a href="https://github.com/Aadithya-kl"><img src="https://github.com/Aadithya-kl.png?size=96" width="48" height="48" alt="Aadithya-kl" title="Aadithya-kl"></a>
 <a href="https://github.com/Sarbansah07"><img src="https://github.com/Sarbansah07.png?size=96" width="48" height="48" alt="Sarbansah07" title="Sarbansah07"></a>
 <a href="https://github.com/Boulea7"><img src="https://github.com/Boulea7.png?size=96" width="48" height="48" alt="Boulea7" title="Boulea7"></a>

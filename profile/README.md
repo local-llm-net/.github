@@ -29,15 +29,16 @@ Every project here runs inference in-process, on your own hardware: no cloud cal
 | **[cllm](https://github.com/local-llm-net/cllm)** | Bare-metal unikernel (C). **No operating system.** Boots on x86 and serves HTTP with no OS; linking LLM inference into the kernel is the open challenge. The kernel *is* the application. | [good first issues](https://github.com/local-llm-net/cllm/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
 | **[clowd](https://github.com/local-llm-net/clowd)** | Desktop assistant (Tauri + Rust). CPU-first **local AI assistant for laptops** — streaming chat, document RAG, built-in OpenAI-compatible API server for editors, MCP tool calling, Whisper voice input. No accounts, no cloud, no telemetry. | [good first issues](https://github.com/local-llm-net/clowd/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
 | **[rullur](https://github.com/local-llm-net/rullur)** | Inference engine (Rust). **Transparent internals**: every step is an inspectable micro-op in a computation graph. Verified on CUDA for LLaMA, Phi-3 and Qwen2.5; more architectures and backends in progress. | [good first issues](https://github.com/local-llm-net/rullur/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
-| **[smid](https://github.com/local-llm-net/smid)** | Research libraries (Rust). Compiles a *known* LLM deployment into an immutable **.smid bundle** under an exact-quality contract — and publishes the measurement discipline, including negative results. | [good first issues](https://github.com/local-llm-net/smid/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
 | **[zigllm](https://github.com/local-llm-net/zigllm)** | Educational LLM (Zig). **Learn by building.** 15 architectures, 340+ tests, 6 progressive layers from raw tensors to text generation. | [good first issues](https://github.com/local-llm-net/zigllm/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+
+Related: [smid](https://github.com/skelf-labs/smid), from Skelf Labs, compiles a known LLM deployment into an immutable .smid bundle under an exact-quality contract.
 
 ### Which project should I use?
 
 - **Run a local model today, from your own code or as a server:** [mullama](https://github.com/local-llm-net/mullama) (llama.cpp-backed; Python, Node.js, Go, PHP, Rust, C).
 - **A desktop app for chat and your documents:** [clowd](https://github.com/local-llm-net/clowd).
 - **On a phone:** [llamafu](https://github.com/local-llm-net/llamafu) (Flutter). **From .NET:** [llmdot](https://github.com/local-llm-net/llmdot).
-- **Many model architectures in pure Rust:** [unillm](https://github.com/local-llm-net/unillm). **Understand GPU serving step by step:** [rullur](https://github.com/local-llm-net/rullur). **Measure deployments honestly:** [smid](https://github.com/local-llm-net/smid).
+- **Many model architectures in pure Rust:** [unillm](https://github.com/local-llm-net/unillm). **Understand GPU serving step by step:** [rullur](https://github.com/local-llm-net/rullur).
 - **Learn how an LLM works by building one:** [zigllm](https://github.com/local-llm-net/zigllm). **Run without an OS:** [cllm](https://github.com/local-llm-net/cllm).
 
 ### Contribute

@@ -5,7 +5,7 @@
     {"name": "clowd", "repo": "local-llm-net/clowd", "summary": "Desktop app for local chat, RAG and an OpenAI-compatible API", "test_report_form": false},
     {"name": "unillm", "repo": "local-llm-net/unillm", "summary": "Rust inference library and CLI (Candle), many architectures"},
     {"name": "rullur", "repo": "local-llm-net/rullur", "summary": "Rust serving engine, single-node CUDA"},
-    {"name": "smid", "repo": "local-llm-net/smid", "summary": "Research compiler for specialized CUDA inference"},
+    {"name": "smid", "repo": "skelf-labs/smid", "summary": "Research compiler for specialized CUDA inference (a related project from Skelf Labs)"},
     {"name": "cllm", "repo": "local-llm-net/cllm", "summary": "x86 unikernel that serves LLM inference over HTTP", "gaps": false, "gaps_reason": "its inference endpoints are not wired to llama.cpp yet"},
     {"name": "llamafu", "repo": "local-llm-net/llamafu", "summary": "Flutter / Dart FFI on-device inference"},
     {"name": "llmdot", "repo": "local-llm-net/llmdot", "summary": "Managed .NET GGUF runtime"},
@@ -160,7 +160,7 @@
       "ram": null,
       "result": "works",
       "tok_s": 15.93,
-      "source": "https://github.com/local-llm-net/smid/blob/bf957915ee9e8dffe506ec799a629d602a11c3f8/docs/STATUS.md",
+      "source": "https://github.com/skelf-labs/smid/blob/bf957915ee9e8dffe506ec799a629d602a11c3f8/docs/STATUS.md",
       "date": "2026-11-10",
       "notes": "Batch 1, output matched vLLM exactly (vLLM 17.43 tok/s). Batch 8 split-K median 36.09 tok/s."
     },

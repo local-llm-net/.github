@@ -61,11 +61,11 @@ Which models run on which local-llm-net project, on what hardware, and how fast.
 
 ## smid
 
-[local-llm-net/smid](https://github.com/local-llm-net/smid): Research compiler for specialized CUDA inference.
+[skelf-labs/smid](https://github.com/skelf-labs/smid): Research compiler for specialized CUDA inference (a related project from Skelf Labs).
 
 | Model | Quant | Result | tok/s | OS | Hardware | RAM | Version | Date | Source | Notes |
 |---|---|---|--:|---|---|---|---|---|---|---|
-| Qwen2.5-7B | BF16 | Works | 15.93 | n/r | NVIDIA L4 | n/r | `9938c19d85ef` | 2026-11-10 | [STATUS.md](https://github.com/local-llm-net/smid/blob/bf957915ee9e8dffe506ec799a629d602a11c3f8/docs/STATUS.md) | Batch 1, output matched vLLM exactly (vLLM 17.43 tok/s). Batch 8 split-K median 36.09 tok/s. |
+| Qwen2.5-7B | BF16 | Works | 15.93 | n/r | NVIDIA L4 | n/r | `9938c19d85ef` | 2026-11-10 | [STATUS.md](https://github.com/skelf-labs/smid/blob/bf957915ee9e8dffe506ec799a629d602a11c3f8/docs/STATUS.md) | Batch 1, output matched vLLM exactly (vLLM 17.43 tok/s). Batch 8 split-K median 36.09 tok/s. |
 
 ## cllm
 

@@ -2,7 +2,7 @@
 
 Thanks for your interest in contributing. This guide applies to every local-llm-net repository that doesn't have its own CONTRIBUTING.md. Where a repository has its own guide, follow that one first.
 
-The public projects are [mullama](https://github.com/local-llm-net/mullama), [unillm](https://github.com/local-llm-net/unillm), [llmdot](https://github.com/local-llm-net/llmdot), [llamafu](https://github.com/local-llm-net/llamafu), [cllm](https://github.com/local-llm-net/cllm), [clowd](https://github.com/local-llm-net/clowd), [rullur](https://github.com/local-llm-net/rullur), [smid](https://github.com/local-llm-net/smid) and [zigllm](https://github.com/local-llm-net/zigllm).
+The public projects are [mullama](https://github.com/local-llm-net/mullama), [unillm](https://github.com/local-llm-net/unillm), [llmdot](https://github.com/local-llm-net/llmdot), [llamafu](https://github.com/local-llm-net/llamafu), [cllm](https://github.com/local-llm-net/cllm), [clowd](https://github.com/local-llm-net/clowd), [rullur](https://github.com/local-llm-net/rullur) and [zigllm](https://github.com/local-llm-net/zigllm). The related project [smid](https://github.com/skelf-labs/smid) is developed by Skelf Labs and has its own repository.
 
 ## Picking an issue
 

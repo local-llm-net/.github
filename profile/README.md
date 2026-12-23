@@ -45,6 +45,28 @@ Related: [smid](https://github.com/skelf-labs/smid), from Skelf Labs, compiles a
 
 Local AI is going mainstream, and these projects are early enough that one contributor can shape them. Read [the vision and tickets you can take on today](https://github.com/orgs/local-llm-net/discussions/9), browse the [roadmap board](https://github.com/orgs/local-llm-net/projects/1), or say hello in [Discussions](https://github.com/orgs/local-llm-net/discussions). Ran a project on your own hardware? A test report counts as a contribution. Mentorship is available through the [Open Source Mentorship Programme](https://github.com/orgs/local-llm-net/discussions/2).
 
+### Pick a track
+
+New here? Pick the kind of work you enjoy. Each link is a search of open `good first issue` issues:
+
+- **No code: docs, examples and listings.** [Docs and listing issues](https://github.com/search?q=org%3Alocal-llm-net+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3Adocumentation%2Cdocs%2Clisting&type=issues) across every project, including the awesome lists.
+- **Tests and reliability.** [Testing issues](https://github.com/search?q=org%3Alocal-llm-net+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3Atesting&type=issues) across the stack.
+- **Rust runtimes and apps.** [unillm, rullur, smid and clowd](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+-label%3Alisting+repo%3Alocal-llm-net%2Funillm+repo%3Alocal-llm-net%2Frullur+repo%3Alocal-llm-net%2Fsmid+repo%3Alocal-llm-net%2Fclowd&type=issues).
+- **Bindings and mobile.** [mullama (Python, Node.js, Go, PHP, Rust, C), llamafu (Flutter) and llmdot (.NET)](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+-label%3Alisting+repo%3Alocal-llm-net%2Fmullama+repo%3Alocal-llm-net%2Fllamafu+repo%3Alocal-llm-net%2Fllmdot&type=issues).
+- **Close to the metal.** [cllm (C unikernel) and zigllm (Zig)](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+-label%3Alisting+repo%3Alocal-llm-net%2Fcllm+repo%3Alocal-llm-net%2Fzigllm&type=issues).
+
+Comment on an issue to claim it. The [contributing guide](https://github.com/local-llm-net/.github/blob/main/CONTRIBUTING.md) covers the rest.
+
+### Finished one? Try a second project
+
+A second project is the quickest way to learn how the pieces fit:
+
+- **mullama and clowd:** clowd's inference engine is built on mullama, and both are adding Ollama-compatible API endpoints so tools like Open WebUI can connect ([mullama#59](https://github.com/local-llm-net/mullama/issues/59), [clowd#33](https://github.com/local-llm-net/clowd/issues/33)).
+- **GGUF across the stack:** mullama, llamafu, llmdot and unillm all load GGUF model files. A model that misbehaves in one is worth testing in another.
+- **[`integration` issues](https://github.com/search?q=org%3Alocal-llm-net+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues)** connect a project to the tools people already use.
+
+Merged work is credited on the wall below, and you can list yourself in **[local-llm-net talent](https://github.com/local-llm-net/talent)** with your merged pull requests as proof of work. Tips: [Standing out as a local-llm-net contributor](https://github.com/local-llm-net/.github/blob/main/STANDING-OUT.md).
+
 ### What sets the stack apart
 
 - **Every layer, one family** — a server, Rust runtimes, a .NET library, a Flutter plugin, a desktop app, a unikernel and a teaching codebase, all built around local inference.

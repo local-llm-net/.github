@@ -2,11 +2,11 @@
 
 Thanks for your interest in contributing. This guide applies to every local-llm-net repository that doesn't have its own CONTRIBUTING.md. Where a repository has its own guide, follow that one first.
 
-The public projects are [mullama](https://github.com/local-llm-net/mullama), [unillm](https://github.com/local-llm-net/unillm), [llmdot](https://github.com/local-llm-net/llmdot), [llamafu](https://github.com/local-llm-net/llamafu), [cllm](https://github.com/local-llm-net/cllm), [clowd](https://github.com/local-llm-net/clowd), [rullur](https://github.com/local-llm-net/rullur) and [zigllm](https://github.com/local-llm-net/zigllm). The related project [smid](https://github.com/skelf-labs/smid) is developed by Skelf Labs and has its own repository.
+For desktop and mobile apps, start with [Clowd](https://github.com/local-llm-net/clowd) and [Clowd Mobile](https://github.com/local-llm-net/clowd-mobile). For developer tools, explore [Mullama](https://github.com/local-llm-net/mullama), [Llamafu](https://github.com/local-llm-net/llamafu), [llmdot](https://github.com/local-llm-net/llmdot) and [unillm](https://github.com/local-llm-net/unillm). For teaching and examples, see [zigllm](https://github.com/local-llm-net/zigllm).
 
 ## Picking an issue
 
-All open work is on the [local-llm-net roadmap board](https://github.com/orgs/local-llm-net/projects/1). Each item has a Priority (P0 is most urgent) and a Size:
+Browse open issues in each repository or visit the [local-llm-net roadmap board](https://github.com/orgs/local-llm-net/projects/1). Board items have a Priority (P0 is most urgent) and a Size:
 
 - **S**: under two hours
 - **M**: about a day

@@ -1,7 +1,8 @@
 # Adding a result to the compatibility matrix
 
-The [compatibility matrix](README.md) records which models run on which local-llm-net project,
-on what hardware, and how fast. Adding a row is the easiest first pull request in the
+The [compatibility matrix](README.md) records which models run on which hardware and how fast.
+For new tests, choose a local-llm.net project from the [gaps list](README.md#most-wanted-gaps).
+Adding a row is the easiest first pull request in the
 organisation: one JSON object, no build, no tests to write.
 
 There are two ways to contribute a result. Either is fine, and failures are as useful as successes.

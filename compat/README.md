@@ -2,11 +2,11 @@
 
 # Model compatibility matrix
 
-Which models run on which local-llm-net project, on what hardware, and how fast. Every row links to its evidence: a test report issue, a pull request, or a pinned benchmark or doc in the project's repository.
+Model and hardware test results for local-llm.net projects, including historical results for projects now maintained by Skelf Labs. Every row links to its evidence: a test report issue, a pull request, or a pinned benchmark or doc in the project's repository.
 
 **Add your result:** open a [Test report](CONTRIBUTING.md#1-open-a-test-report) on the project you ran, or add a row yourself with a pull request; see [CONTRIBUTING.md](CONTRIBUTING.md). The data lives in [matrix.json](matrix.json) and the format is in [schema.md](schema.md).
 
-12 results across 7 of 9 projects: 11 works, 0 works with workarounds, 1 fails.
+12 results across 7 of 8 projects: 11 works, 0 works with workarounds, 1 fails.
 
 `tok/s` is single-stream generation (decode) speed unless the notes say otherwise. `n/r` means the source did not record it.
 
@@ -17,7 +17,6 @@ Which models run on which local-llm-net project, on what hardware, and how fast.
 - [unillm](#unillm) (1 result)
 - [rullur](#rullur) (5 results)
 - [smid](#smid) (1 result)
-- [cllm](#cllm) (0 results)
 - [llamafu](#llamafu) (1 result)
 - [llmdot](#llmdot) (2 results)
 - [zigllm](#zigllm) (0 results)
@@ -49,31 +48,23 @@ Which models run on which local-llm-net project, on what hardware, and how fast.
 
 ## rullur
 
-[local-llm-net/rullur](https://github.com/local-llm-net/rullur): Rust serving engine, single-node CUDA.
+[skelf-labs/rullur](https://github.com/skelf-labs/rullur): Rust inference engine from Skelf Labs (historical results).
 
 | Model | Quant | Result | tok/s | OS | Hardware | RAM | Version | Date | Source | Notes |
 |---|---|---|--:|---|---|---|---|---|---|---|
-| Phi-3-mini-4k-instruct | HF safetensors (unquantized) | Works | – | Linux (rented GPU host) | NVIDIA RTX 4090 (sm_89), CUDA 12.4 | n/r | `6c895cf` | 2026-06-29 | [20260629-143649-cell.md](https://github.com/local-llm-net/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260629-143649-cell.md) | Raw greedy probe 6/6 coherent, 291/291 weights loaded. |
-| Qwen2.5-0.5B | HF safetensors (unquantized) | Works | – | Linux (rented GPU host) | NVIDIA RTX 4090 (sm_89), CUDA 12.4 | n/r | `6c895cf` | 2026-06-29 | [20260629-135238-cell.md](https://github.com/local-llm-net/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260629-135238-cell.md) | Raw greedy probe 6/6 coherent, matches the numpy reference. |
-| Qwen2.5-3B-Instruct | HF safetensors BF16, loaded as F32 | Fails | – | Linux (rented GPU host) | NVIDIA RTX 4090 (sm_89) | n/r | `8dd87e4` | 2026-07-01 | [20260701-142833-cell.md](https://github.com/local-llm-net/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260701-142833-cell.md) | Loads and serves (API smoke 8/8) but greedy output degenerates into repetition after the first few tokens. Suspected precision issue, not yet cross-checked. |
-| SmolLM2-1.7B | HF safetensors (unquantized) | Works | 85 | Linux (rented GPU host) | NVIDIA RTX 4090 (sm_89) | n/r | `f9eb9a5` | 2026-06-13 | [20260613-1606-smollm-kv.md](https://github.com/local-llm-net/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260613-1606-smollm-kv.md) | Synthetic suite 5/5, throughput p50 (vLLM 203 on the same host). |
-| TinyLlama-1.1B-Chat-v1.0 | HF safetensors (unquantized) | Works | 159.3 | Linux (rented GPU host) | NVIDIA RTX 4090 (sm_89), CUDA 12.4 | n/r | `b6039a7` | 2026-06-25 | [20260625-144719-tl-batch1-thruput.md](https://github.com/local-llm-net/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260625-144719-tl-batch1-thruput.md) | Batch 1, greedy, 256-token decodes. 505.2 tok/s aggregate at batch 4. |
+| Phi-3-mini-4k-instruct | HF safetensors (unquantized) | Works | – | Linux (rented GPU host) | NVIDIA RTX 4090 (sm_89), CUDA 12.4 | n/r | `6c895cf` | 2026-06-29 | [20260629-143649-cell.md](https://github.com/skelf-labs/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260629-143649-cell.md) | Raw greedy probe 6/6 coherent, 291/291 weights loaded. |
+| Qwen2.5-0.5B | HF safetensors (unquantized) | Works | – | Linux (rented GPU host) | NVIDIA RTX 4090 (sm_89), CUDA 12.4 | n/r | `6c895cf` | 2026-06-29 | [20260629-135238-cell.md](https://github.com/skelf-labs/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260629-135238-cell.md) | Raw greedy probe 6/6 coherent, matches the numpy reference. |
+| Qwen2.5-3B-Instruct | HF safetensors BF16, loaded as F32 | Fails | – | Linux (rented GPU host) | NVIDIA RTX 4090 (sm_89) | n/r | `8dd87e4` | 2026-07-01 | [20260701-142833-cell.md](https://github.com/skelf-labs/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260701-142833-cell.md) | Loads and serves (API smoke 8/8) but greedy output degenerates into repetition after the first few tokens. Suspected precision issue, not yet cross-checked. |
+| SmolLM2-1.7B | HF safetensors (unquantized) | Works | 85 | Linux (rented GPU host) | NVIDIA RTX 4090 (sm_89) | n/r | `f9eb9a5` | 2026-06-13 | [20260613-1606-smollm-kv.md](https://github.com/skelf-labs/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260613-1606-smollm-kv.md) | Synthetic suite 5/5, throughput p50 (vLLM 203 on the same host). |
+| TinyLlama-1.1B-Chat-v1.0 | HF safetensors (unquantized) | Works | 159.3 | Linux (rented GPU host) | NVIDIA RTX 4090 (sm_89), CUDA 12.4 | n/r | `b6039a7` | 2026-06-25 | [20260625-144719-tl-batch1-thruput.md](https://github.com/skelf-labs/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260625-144719-tl-batch1-thruput.md) | Batch 1, greedy, 256-token decodes. 505.2 tok/s aggregate at batch 4. |
 
 ## smid
 
-[skelf-labs/smid](https://github.com/skelf-labs/smid): Research compiler for specialized CUDA inference (a related project from Skelf Labs).
+[skelf-labs/smid](https://github.com/skelf-labs/smid): Research compiler for CUDA inference from Skelf Labs (historical results).
 
 | Model | Quant | Result | tok/s | OS | Hardware | RAM | Version | Date | Source | Notes |
 |---|---|---|--:|---|---|---|---|---|---|---|
 | Qwen2.5-7B | BF16 | Works | 15.93 | n/r | NVIDIA L4 | n/r | `9938c19d85ef` | 2026-11-10 | [STATUS.md](https://github.com/skelf-labs/smid/blob/bf957915ee9e8dffe506ec799a629d602a11c3f8/docs/STATUS.md) | Batch 1, output matched vLLM exactly (vLLM 17.43 tok/s). Batch 8 split-K median 36.09 tok/s. |
-
-## cllm
-
-[local-llm-net/cllm](https://github.com/local-llm-net/cllm): x86 unikernel that serves LLM inference over HTTP.
-
-No results yet. Be the first: [open a test report](https://github.com/local-llm-net/cllm/issues/new?template=test_report.yml) or [add a row](CONTRIBUTING.md).
-
-Left out of the gaps list because its inference endpoints are not wired to llama.cpp yet.
 
 ## llamafu
 
@@ -104,20 +95,20 @@ Popular models with no result yet for a project. Any row here is a good first co
 
 | Model | Projects with no result | Projects with a result |
 |---|---|---|
-| Llama 3.2 1B | mullama, clowd, unillm, rullur, smid, llamafu, llmdot, zigllm | – |
-| Llama 3.2 3B | mullama, clowd, unillm, rullur, smid, llamafu, llmdot, zigllm | – |
-| Llama 3.1 8B | mullama, clowd, unillm, rullur, smid, llamafu, llmdot, zigllm | – |
-| Qwen2.5 0.5B | clowd, unillm, smid, zigllm | mullama, rullur, llamafu, llmdot |
-| Qwen2.5 1.5B | mullama, clowd, unillm, rullur, smid, llamafu, llmdot, zigllm | – |
-| Qwen2.5 7B | mullama, clowd, unillm, rullur, llamafu, llmdot, zigllm | smid |
-| Qwen3 4B | mullama, clowd, unillm, rullur, smid, llamafu, llmdot, zigllm | – |
-| Qwen3.5 4B | mullama, unillm, rullur, smid, llamafu, llmdot, zigllm | clowd |
-| Gemma 2 2B | mullama, clowd, unillm, rullur, smid, llamafu, llmdot, zigllm | – |
-| Gemma 3 4B | mullama, clowd, unillm, rullur, smid, llamafu, llmdot, zigllm | – |
-| Phi-3 mini | mullama, clowd, unillm, smid, llamafu, llmdot, zigllm | rullur |
-| Mistral 7B | mullama, clowd, unillm, rullur, smid, llamafu, llmdot, zigllm | – |
-| TinyLlama 1.1B | mullama, clowd, smid, llamafu, zigllm | unillm, rullur, llmdot |
-| SmolLM2 1.7B | mullama, clowd, unillm, smid, llamafu, llmdot, zigllm | rullur |
-| DeepSeek-R1-Distill-Qwen 1.5B | mullama, clowd, unillm, rullur, smid, llamafu, llmdot, zigllm | – |
+| Llama 3.2 1B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| Llama 3.2 3B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| Llama 3.1 8B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| Qwen2.5 0.5B | clowd, unillm, zigllm | mullama, llamafu, llmdot |
+| Qwen2.5 1.5B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| Qwen2.5 7B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| Qwen3 4B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| Qwen3.5 4B | mullama, unillm, llamafu, llmdot, zigllm | clowd |
+| Gemma 2 2B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| Gemma 3 4B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| Phi-3 mini | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| Mistral 7B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| TinyLlama 1.1B | mullama, clowd, llamafu, zigllm | unillm, llmdot |
+| SmolLM2 1.7B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| DeepSeek-R1-Distill-Qwen 1.5B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
 
-Projects with no results at all: [cllm](#cllm), [zigllm](#zigllm).
+Projects with no results at all: [zigllm](#zigllm).

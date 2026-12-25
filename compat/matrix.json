@@ -4,9 +4,8 @@
     {"name": "mullama", "repo": "local-llm-net/mullama", "summary": "Local LLM runtime and server (llama.cpp), drop-in Ollama alternative"},
     {"name": "clowd", "repo": "local-llm-net/clowd", "summary": "Desktop app for local chat, RAG and an OpenAI-compatible API", "test_report_form": false},
     {"name": "unillm", "repo": "local-llm-net/unillm", "summary": "Rust inference library and CLI (Candle), many architectures"},
-    {"name": "rullur", "repo": "local-llm-net/rullur", "summary": "Rust serving engine, single-node CUDA"},
-    {"name": "smid", "repo": "skelf-labs/smid", "summary": "Research compiler for specialized CUDA inference (a related project from Skelf Labs)"},
-    {"name": "cllm", "repo": "local-llm-net/cllm", "summary": "x86 unikernel that serves LLM inference over HTTP", "gaps": false, "gaps_reason": "its inference endpoints are not wired to llama.cpp yet"},
+    {"name": "rullur", "repo": "skelf-labs/rullur", "summary": "Rust inference engine from Skelf Labs (historical results)", "gaps": false, "gaps_reason": "the project is maintained by Skelf Labs"},
+    {"name": "smid", "repo": "skelf-labs/smid", "summary": "Research compiler for CUDA inference from Skelf Labs (historical results)", "gaps": false, "gaps_reason": "the project is maintained by Skelf Labs"},
     {"name": "llamafu", "repo": "local-llm-net/llamafu", "summary": "Flutter / Dart FFI on-device inference"},
     {"name": "llmdot", "repo": "local-llm-net/llmdot", "summary": "Managed .NET GGUF runtime"},
     {"name": "zigllm", "repo": "local-llm-net/zigllm", "summary": "Educational transformer inference in Zig"}
@@ -85,7 +84,7 @@
       "ram": null,
       "result": "works",
       "tok_s": 159.3,
-      "source": "https://github.com/local-llm-net/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260625-144719-tl-batch1-thruput.md",
+      "source": "https://github.com/skelf-labs/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260625-144719-tl-batch1-thruput.md",
       "date": "2026-06-25",
       "notes": "Batch 1, greedy, 256-token decodes. 505.2 tok/s aggregate at batch 4."
     },
@@ -100,7 +99,7 @@
       "ram": null,
       "result": "works",
       "tok_s": 85,
-      "source": "https://github.com/local-llm-net/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260613-1606-smollm-kv.md",
+      "source": "https://github.com/skelf-labs/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260613-1606-smollm-kv.md",
       "date": "2026-06-13",
       "notes": "Synthetic suite 5/5, throughput p50 (vLLM 203 on the same host)."
     },
@@ -115,7 +114,7 @@
       "ram": null,
       "result": "works",
       "tok_s": null,
-      "source": "https://github.com/local-llm-net/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260629-143649-cell.md",
+      "source": "https://github.com/skelf-labs/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260629-143649-cell.md",
       "date": "2026-06-29",
       "notes": "Raw greedy probe 6/6 coherent, 291/291 weights loaded."
     },
@@ -130,7 +129,7 @@
       "ram": null,
       "result": "works",
       "tok_s": null,
-      "source": "https://github.com/local-llm-net/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260629-135238-cell.md",
+      "source": "https://github.com/skelf-labs/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260629-135238-cell.md",
       "date": "2026-06-29",
       "notes": "Raw greedy probe 6/6 coherent, matches the numpy reference."
     },
@@ -145,7 +144,7 @@
       "ram": null,
       "result": "fails",
       "tok_s": null,
-      "source": "https://github.com/local-llm-net/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260701-142833-cell.md",
+      "source": "https://github.com/skelf-labs/rullur/blob/3db04859f6b13b8dffa8fa07e2d16770596991c2/docs/progress/runs/20260701-142833-cell.md",
       "date": "2026-07-01",
       "notes": "Loads and serves (API smoke 8/8) but greedy output degenerates into repetition after the first few tokens. Suspected precision issue, not yet cross-checked."
     },

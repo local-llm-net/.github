@@ -131,7 +131,7 @@ def render(data: dict) -> str:
     w("")
     w("# Model compatibility matrix")
     w("")
-    w("Which models run on which local-llm-net project, on what hardware, and how fast. "
+    w("Model and hardware test results for local-llm.net projects, including historical results for projects now maintained by Skelf Labs. "
       "Every row links to its evidence: a test report issue, a pull request, or a pinned "
       "benchmark or doc in the project's repository.")
     w("")

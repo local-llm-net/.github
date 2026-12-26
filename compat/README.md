@@ -6,7 +6,7 @@ Model and hardware test results for local-llm.net projects, including historical
 
 **Add your result:** open a [Test report](CONTRIBUTING.md#1-open-a-test-report) on the project you ran, or add a row yourself with a pull request; see [CONTRIBUTING.md](CONTRIBUTING.md). The data lives in [matrix.json](matrix.json) and the format is in [schema.md](schema.md).
 
-12 results across 7 of 8 projects: 11 works, 0 works with workarounds, 1 fails.
+12 results across 7 of 9 projects: 11 works, 0 works with workarounds, 1 fails.
 
 `tok/s` is single-stream generation (decode) speed unless the notes say otherwise. `n/r` means the source did not record it.
 
@@ -14,6 +14,7 @@ Model and hardware test results for local-llm.net projects, including historical
 
 - [mullama](#mullama) (1 result)
 - [clowd](#clowd) (1 result)
+- [heymate](#heymate) (0 results)
 - [unillm](#unillm) (1 result)
 - [rullur](#rullur) (5 results)
 - [smid](#smid) (1 result)
@@ -37,6 +38,12 @@ Model and hardware test results for local-llm.net projects, including historical
 | Model | Quant | Result | tok/s | OS | Hardware | RAM | Version | Date | Source | Notes |
 |---|---|---|--:|---|---|---|---|---|---|---|
 | Qwen3.5-4B | Ollama qwen3.5:4b (quant not recorded) | Works | 11 | n/r | Intel Core i9-12950HX (8 performance cores) | n/r | `45ca7dad90b0` | 2026-12-11 | [first-chat.md](https://github.com/local-llm-net/clowd/blob/db28492670ca112de4acc6d975514de43c729be1/documentation/docs/getting-started/first-chat.md) | Recommended catalog model. The docs quote roughly 8-12 tok/s on a laptop CPU. |
+
+## heymate
+
+[local-llm-net/heymate](https://github.com/local-llm-net/heymate): Desktop companion for local chat, voice and reviewed Windows automation.
+
+No results yet. Be the first: [open a test report](https://github.com/local-llm-net/heymate/issues/new?template=test_report.yml) or [add a row](CONTRIBUTING.md).
 
 ## unillm
 
@@ -95,20 +102,20 @@ Popular models with no result yet for a project. Any row here is a good first co
 
 | Model | Projects with no result | Projects with a result |
 |---|---|---|
-| Llama 3.2 1B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
-| Llama 3.2 3B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
-| Llama 3.1 8B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
-| Qwen2.5 0.5B | clowd, unillm, zigllm | mullama, llamafu, llmdot |
-| Qwen2.5 1.5B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
-| Qwen2.5 7B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
-| Qwen3 4B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
-| Qwen3.5 4B | mullama, unillm, llamafu, llmdot, zigllm | clowd |
-| Gemma 2 2B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
-| Gemma 3 4B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
-| Phi-3 mini | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
-| Mistral 7B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
-| TinyLlama 1.1B | mullama, clowd, llamafu, zigllm | unillm, llmdot |
-| SmolLM2 1.7B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
-| DeepSeek-R1-Distill-Qwen 1.5B | mullama, clowd, unillm, llamafu, llmdot, zigllm | – |
+| Llama 3.2 1B | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
+| Llama 3.2 3B | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
+| Llama 3.1 8B | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
+| Qwen2.5 0.5B | clowd, heymate, unillm, zigllm | mullama, llamafu, llmdot |
+| Qwen2.5 1.5B | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
+| Qwen2.5 7B | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
+| Qwen3 4B | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
+| Qwen3.5 4B | mullama, heymate, unillm, llamafu, llmdot, zigllm | clowd |
+| Gemma 2 2B | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
+| Gemma 3 4B | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
+| Phi-3 mini | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
+| Mistral 7B | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
+| TinyLlama 1.1B | mullama, clowd, heymate, llamafu, zigllm | unillm, llmdot |
+| SmolLM2 1.7B | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
+| DeepSeek-R1-Distill-Qwen 1.5B | mullama, clowd, heymate, unillm, llamafu, llmdot, zigllm | – |
 
-Projects with no results at all: [zigllm](#zigllm).
+Projects with no results at all: [heymate](#heymate), [zigllm](#zigllm).

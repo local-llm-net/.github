@@ -22,6 +22,8 @@ Open-source tools for chatting with local models, working with documents and add
 
 **[Clowd Mobile](https://github.com/local-llm-net/clowd-mobile)** is the beta companion for Android and iOS. Pair it with Clowd or Mullama over your local network or Tailscale. Your computer runs the model and streams replies to your phone.
 
+**[Ukkin](https://github.com/local-llm-net/ukkin)** is an experimental Flutter app for creating personal AI agents that automate everyday tasks. It uses [Llamafu](https://github.com/local-llm-net/llamafu) to run language models directly on your phone.
+
 **[HeyMate](https://github.com/local-llm-net/heymate)** is a desktop companion for hands-on tasks. On Windows, dictate a note, follow changes in a window or review a sequence of actions before it runs. Speech recognition and chat run locally with Whisper and Mullama. The experimental macOS and Linux clients support typed chat and spoken replies.
 
 [Windows preview](https://github.com/local-llm-net/heymate/releases) · [Desktop commands](https://github.com/local-llm-net/heymate/blob/main/docs/guide.md#windows-desktop-controls) · [Help test HeyMate](https://github.com/local-llm-net/heymate/issues?q=is%3Aopen+label%3Atesting)

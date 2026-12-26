@@ -2,7 +2,7 @@
 
 Thanks for your interest in contributing. This guide applies to every local-llm-net repository that doesn't have its own CONTRIBUTING.md. Where a repository has its own guide, follow that one first.
 
-For desktop and mobile apps, start with [Clowd](https://github.com/local-llm-net/clowd), [Clowd Mobile](https://github.com/local-llm-net/clowd-mobile) and [HeyMate](https://github.com/local-llm-net/heymate). For developer tools, explore [Mullama](https://github.com/local-llm-net/mullama), [Llamafu](https://github.com/local-llm-net/llamafu), [llmdot](https://github.com/local-llm-net/llmdot) and [unillm](https://github.com/local-llm-net/unillm). For teaching and examples, see [zigllm](https://github.com/local-llm-net/zigllm).
+For desktop and mobile apps, start with [Clowd](https://github.com/local-llm-net/clowd), [Clowd Mobile](https://github.com/local-llm-net/clowd-mobile), [Ukkin](https://github.com/local-llm-net/ukkin) and [HeyMate](https://github.com/local-llm-net/heymate). For developer tools, explore [Mullama](https://github.com/local-llm-net/mullama), [Llamafu](https://github.com/local-llm-net/llamafu), [llmdot](https://github.com/local-llm-net/llmdot) and [unillm](https://github.com/local-llm-net/unillm). For teaching and examples, see [zigllm](https://github.com/local-llm-net/zigllm).
 
 Interested in voice or accessibility? [HeyMate testing tasks](https://github.com/local-llm-net/heymate/issues?q=is%3Aopen+label%3Atesting) cover microphones, native desktop controls and local model performance. Use disposable windows with invented text. Keep personal audio, clipboard data and private screenshots out of reports.
 

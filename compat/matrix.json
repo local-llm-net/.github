@@ -3,6 +3,7 @@
   "projects": [
     {"name": "mullama", "repo": "local-llm-net/mullama", "summary": "Local LLM runtime and server (llama.cpp), drop-in Ollama alternative"},
     {"name": "clowd", "repo": "local-llm-net/clowd", "summary": "Desktop app for local chat, RAG and an OpenAI-compatible API", "test_report_form": false},
+    {"name": "heymate", "repo": "local-llm-net/heymate", "summary": "Desktop companion for local chat, voice and reviewed Windows automation"},
     {"name": "unillm", "repo": "local-llm-net/unillm", "summary": "Rust inference library and CLI (Candle), many architectures"},
     {"name": "rullur", "repo": "skelf-labs/rullur", "summary": "Rust inference engine from Skelf Labs (historical results)", "gaps": false, "gaps_reason": "the project is maintained by Skelf Labs"},
     {"name": "smid", "repo": "skelf-labs/smid", "summary": "Research compiler for CUDA inference from Skelf Labs (historical results)", "gaps": false, "gaps_reason": "the project is maintained by Skelf Labs"},

@@ -20,6 +20,8 @@ Open-source tools for chatting with local models, working with documents and add
 
 [Installation guide](https://github.com/local-llm-net/clowd/blob/main/documentation/docs/getting-started/install.md) · [Your first chat](https://github.com/local-llm-net/clowd/blob/main/documentation/docs/getting-started/first-chat.md)
 
+**[DSCode](https://github.com/local-llm-net/dscode)** is a code editor that connects to the model running in Clowd. Ask it to explain a function, plan a change or suggest edits across files you choose. Review each change in the editor before applying it.
+
 **[Clowd Mobile](https://github.com/local-llm-net/clowd-mobile)** is the beta companion for Android and iOS. Pair it with Clowd or Mullama over your local network or Tailscale. Your computer runs the model and streams replies to your phone.
 
 **[Ukkin](https://github.com/local-llm-net/ukkin)** is an experimental Flutter app for creating personal AI agents that automate everyday tasks. It uses [Llamafu](https://github.com/local-llm-net/llamafu) to run language models directly on your phone.
